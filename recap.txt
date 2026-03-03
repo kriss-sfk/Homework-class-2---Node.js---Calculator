@@ -1,0 +1,8 @@
+conversion.js - e java script file vo koj stavam funkcii 
+za konverzija na razlicni edinici, milji vo sek, km ...
+- Toa e kako alat za presmetki sto moze da se koristat od
+drugite filovi vo proektot
+
+Sekoe presmetuvanje go stavame vo funkcija
+i taa se povikuva so konkretna vrednost da ni vrati 
+rezultar
